@@ -11,6 +11,8 @@ import {
 	CODE_LANGUAGE_CLASS,
 	COPY_CODE_BTN_CLASS,
 	COPY_ICON_SVG,
+	DOWNLOAD_CODE_BTN_CLASS,
+	DOWNLOAD_ICON_SVG,
 	DIAGRAM_SOURCE_CLASS,
 	PREVIEW_CODE_BTN_CLASS,
 	PREVIEW_ICON_SVG,
@@ -66,6 +68,13 @@ export function createButton(
  */
 export function createCopyButton(id: string, idAttribute: string, title: string = 'Copy'): Element {
 	return createButton(COPY_CODE_BTN_CLASS, title, COPY_ICON_SVG, id, idAttribute);
+}
+
+/**
+ * Creates a download button element.
+ */
+export function createDownloadButton(id: string, idAttribute: string, title: string = 'Download'): Element {
+	return createButton(DOWNLOAD_CODE_BTN_CLASS, title, DOWNLOAD_ICON_SVG, id, idAttribute);
 }
 
 /**
