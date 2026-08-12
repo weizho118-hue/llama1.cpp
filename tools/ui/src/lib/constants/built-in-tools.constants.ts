@@ -9,6 +9,7 @@
 
 import {
 	Braces,
+	Brain,
 	Clock,
 	Eye,
 	FilePen,
@@ -41,6 +42,9 @@ export const BUILTIN_TOOL_UI: Readonly<Record<BuiltInTool, BuiltinToolUiEntry>> 
 		label: 'Search in files',
 		source: ToolSource.BUILTIN
 	},
+	[BuiltInTool.MEMORY_DROP]: { icon: Brain, label: 'Forget memory', source: ToolSource.FRONTEND },
+	[BuiltInTool.MEMORY_OPEN]: { icon: Brain, label: 'Open memory', source: ToolSource.FRONTEND },
+	[BuiltInTool.MEMORY_WRITE]: { icon: Brain, label: 'Write memory', source: ToolSource.FRONTEND },
 	[BuiltInTool.READ_FILE]: { icon: FileText, label: 'Read file', source: ToolSource.BUILTIN },
 	[BuiltInTool.READ_MEDIA]: { icon: Eye, label: 'Read media', source: ToolSource.FRONTEND },
 	[BuiltInTool.RUN_JAVASCRIPT]: {
