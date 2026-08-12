@@ -67,6 +67,10 @@ export const IMAGE_FILE_TYPES = {
 	[FileTypeImage.WEBP]: {
 		extensions: [FileExtensionImage.WEBP],
 		mimeTypes: [MimeTypeImage.WEBP]
+	},
+	[FileTypeImage.JXL]: {
+		extensions: [FileExtensionImage.JXL],
+		mimeTypes: [MimeTypeImage.JXL]
 	}
 } as const;
 
