@@ -45,5 +45,8 @@ export enum BuiltInTool {
 	FILE_GLOB_SEARCH = 'file_glob_search',
 	GREP_SEARCH = 'grep_search',
 	EXEC_SHELL_COMMAND = 'exec_shell_command',
-	RUN_JAVASCRIPT = 'run_javascript'
+	RUN_JAVASCRIPT = 'run_javascript',
+	MEMORY_OPEN = 'memory_open',
+	MEMORY_WRITE = 'memory_write',
+	MEMORY_DROP = 'memory_drop'
 }

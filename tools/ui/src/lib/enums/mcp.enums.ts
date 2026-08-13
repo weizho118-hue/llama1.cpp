@@ -56,7 +56,8 @@ export enum MCPContentType {
 export enum JsonSchemaType {
 	OBJECT = 'object',
 	STRING = 'string',
-	NUMBER = 'number'
+	NUMBER = 'number',
+	ARRAY = 'array'
 }
 
 /**
